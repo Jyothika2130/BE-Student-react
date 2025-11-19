@@ -1,10 +1,10 @@
-//common js mpodule sysstem
-const jsonServer=require('json-server')
-const server=jsonServer.create() // to built a mini server
-const middleWares=jsonServer.defaults //midleware return by json server
 
-const route=jsonServer.router("jb.json")  //data path
-server.use(middleWares)    // create akiya servernod json provided middlewares
+const jsonServer=require('json-server')
+const server=jsonServer.create() 
+const middleWares=jsonServer.defaults 
+
+const route=jsonServer.router("jb.json")  
+server.use(middleWares)   
 
 server.use(route)
  const PORT=process.env.PORT || 3000
