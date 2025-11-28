@@ -1,5 +1,9 @@
 {
   "dependencies": {
     "json-server": "^0.17.4"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
   }
 }
